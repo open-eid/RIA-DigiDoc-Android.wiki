@@ -10,4 +10,4 @@
   * [mobile-id-lib](mobile‐id‐lib)
   * [smart-id-lib](smart‐id‐lib)
   * [common-lib](common‐lib)
-* [API documentation](https://open-eid.github.io/RIA-DigiDoc-Android)
+* [API documentation](https://open-eid.github.io/)
