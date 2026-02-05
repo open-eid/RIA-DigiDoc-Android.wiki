@@ -1,6 +1,6 @@
 # How to use it
 * Take a look at how to [manage containers](https://github.com/open-eid/RIA-DigiDoc-Android/wiki/Managing-containers-(libdigidoc-lib))
-* See the [RIA-DigiDoc-Android v3 API](https://open-eid.github.io/RIA-DigiDoc-Android) description
+* See the [RIA-DigiDoc-Android v3 API](https://open-eid.github.io/) description
 * Explore the [Wiki](https://github.com/open-eid/RIA-DigiDoc-Android/wiki) section
 * Download the latest [release](https://github.com/open-eid/RIA-DigiDoc-Android/releases)
 * See the [contributing guide](https://github.com/open-eid/org/blob/master/CONTRIBUTING.md). Your contribution and pull requests are more than welcome
@@ -46,7 +46,7 @@
 * Signing not supported on RIA DigiDoc Android app
 
 # Documentation
-* [RIA DigiDoc v3 API](https://open-eid.github.io/RIA-DigiDoc-Android)
+* [RIA DigiDoc v3 API](https://open-eid.github.io/)
 * [Managing containers](https://github.com/open-eid/RIA-DigiDoc-Android/wiki/Managing-containers-(libdigidoc-lib))
 * [Working with card readers](https://github.com/open-eid/RIA-DigiDoc-Android/wiki/Working-with-card-readers-and-NFC-(smart‐card‐reader‐lib))
 * [CDOC and CDOC2 Crypto actions](https://github.com/open-eid/RIA-DigiDoc-Android/wiki/Crypto-actions-(crypto‐lib))
