@@ -1,6 +1,6 @@
 # How to use it
 * Take a look at how to [manage containers](https://github.com/open-eid/RIA-DigiDoc-Android/wiki/Managing-containers-(libdigidoc-lib))
-* See the [RIA-DigiDoc-Android v3 API](https://open-eid.github.io/) description
+* See the [RIA-DigiDoc-Android API](https://open-eid.github.io/) description
 * Explore the [Wiki](https://github.com/open-eid/RIA-DigiDoc-Android/wiki) section
 * Download the latest [release](https://github.com/open-eid/RIA-DigiDoc-Android/releases)
 * See the [contributing guide](https://github.com/open-eid/org/blob/master/CONTRIBUTING.md). Your contribution and pull requests are more than welcome
@@ -46,7 +46,7 @@
 * Signing not supported on RIA DigiDoc Android app
 
 # Documentation
-* [RIA DigiDoc v3 API](https://open-eid.github.io/)
+* [RIA DigiDoc API](https://open-eid.github.io/)
 * [Managing containers](https://github.com/open-eid/RIA-DigiDoc-Android/wiki/Managing-containers-(libdigidoc-lib))
 * [Working with card readers](https://github.com/open-eid/RIA-DigiDoc-Android/wiki/Working-with-card-readers-and-NFC-(smart‐card‐reader‐lib))
 * [CDOC and CDOC2 Crypto actions](https://github.com/open-eid/RIA-DigiDoc-Android/wiki/Crypto-actions-(crypto‐lib))
@@ -57,10 +57,10 @@
 * [DDOC specification](https://www.id.ee/wp-content/uploads/2020/08/digidoc_format_1.3.pdf)
 
 # Requirements
-* Java **17**
+* Java **21**
 * Android Studio
 * Android 13+ (API Level 33)
-* Gradle 8.14.2 with Android Gradle plugin version 8.11.1
+* Gradle 9.5.0 with Android Gradle plugin version 9.2.1
 * Internet access to external verification services:
   * OCSP (Online Certificate Status Protocol) - http://ocsp.sk.ee, http://aia.sk.ee/esteid2018 and http://aia.sk.ee/eid2016
   * EU List of eIDAS Trusted Lists (LOTL) - https://ec.europa.eu/tools/lotl/eu-lotl.xml
